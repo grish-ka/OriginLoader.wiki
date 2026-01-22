@@ -6,3 +6,4 @@ This wiki covers basic installation, modding and usage.
 * [usage](usage)
   * [installing mods](usage)
   * [running](usage)
+* [mod guide](mod_guide)
