@@ -12,4 +12,4 @@ curl -L -o src/lib/lwjgl_util.jar https://repo1.maven.org/maven2/org/lwjgl/lwjgl
 ```
 then clone the repository and run `./gradlew clean build run `
 
-**Next you should see** [**usage**](usage)
+**Next you should see** [**usage**](Usage)
