@@ -1,5 +1,3 @@
-# Origin Loader
-
 <p align="center">
   <img src="https://img.shields.io/github/actions/workflow/status/grish-ka/OriginLoader/gradle.yml?style=flat&logo=github">
   <img src="https://img.shields.io/badge/Java-17-orange?style=flat&logo=openjdk">
