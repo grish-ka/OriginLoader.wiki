@@ -1,3 +1,10 @@
+# Origin Loader
+
+<p align="center">
+  <img src="https://img.shields.io/github/actions/workflow/status/grish-ka/OriginLoader/gradle.yml?style=flat&logo=github">
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat&logo=openjdk">
+</p>
+
 Welcome to **OriginLoader** wiki! <br>
 **OriginLoader** is a **Minecraft rd-13221** mod loader.
 This wiki covers basic installation, modding and usage.
